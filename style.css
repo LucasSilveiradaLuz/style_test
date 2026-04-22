@@ -1,0 +1,110 @@
+* {
+margin: 0;
+}
+
+#nav {
+    color:blue;
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    width:100vw;
+    height: 10vh;
+}
+#logo {
+    width:25%;
+ background-color: brown;
+}
+#menu { 
+    width:30%;
+    background-color: rgb(124, 70, 3);
+}
+#info {
+    width:25%;
+    background-color: rgb(242, 255, 205);
+}
+#icone {
+    width:20%;
+    background-color: orange;
+}
+
+.produtos {
+    display:flex;
+    justify-content: space-evenly;
+    text-align: center;
+    width:100vw;
+    background-color:brown;
+    box-shadow: 10px 5px 5px black;
+}
+#divisao {
+    background-color: black;
+}
+.imagens {
+    background-color:yellow;
+    width:700px ;
+    height:30vh;
+    position: relative;
+    left:30%;
+    right:60%;
+     display:flex;
+    justify-content: center;
+    text-align: center;
+}
+.promocoes {
+    
+    border-color: black;
+    width:50vw;
+     margin-left: 50px;
+    position:relative;
+    left: 20%;
+    right: 80%;
+    height: 200px;
+     display:flex;
+    justify-content: space-evenly;
+     
+   
+}
+.cards {
+    width:200px;
+    height:190px;
+    background-color: bisque; 
+    
+}
+ #texto {
+    height: 170px;
+    width:90vw;
+    background-color: antiquewhite;
+ }
+footer { 
+    background-color: brown;
+}
+#menu input {
+    width: 300px;
+    height: 40px;
+  margin: 15px;
+}
+input[value="patrocinador"] {
+display:inline-block;
+text-align: justify;
+width:250px;
+height:50px;
+gap: 20px;
+
+}
+.painel {
+
+    width:50vw;
+     margin-left: 50px;
+    position:relative;
+    left: 20%;
+    right: 80%;
+    height: 200px;
+     display:flex;
+    justify-content: space-evenly;
+     
+}
+.linhas {
+    width:150px;
+    height:200px;
+    background-color: rgb(206, 119, 13); 
+    
+}
